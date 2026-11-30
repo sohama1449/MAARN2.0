@@ -1,0 +1,14 @@
+# secrets and local data
+.env
+*.db
+backend/uploads/
+backend/dev_mail/
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+# node
+frontend/node_modules/
+frontend/dist/

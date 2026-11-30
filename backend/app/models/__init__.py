@@ -1,0 +1,53 @@
+"""Import every model so Base.metadata is complete (used by Alembic and tests)."""
+from app.models.ai import (  # noqa: F401
+    AgentExecution,
+    AnalysisReport,
+    ChatConversation,
+    ChatMessage,
+    KnowledgeChunk,
+    KnowledgeDocument,
+    MarketPrice,
+    Recommendation,
+    WeatherSnapshot,
+)
+from app.models.farm import (  # noqa: F401
+    Crop,
+    CropCycle,
+    CropObservation,
+    CropSale,
+    CropStageEvent,
+    CropVariety,
+    Expense,
+    Farm,
+    FarmActivity,
+    FarmBoundary,
+    FertilizerApplication,
+    HarvestRecord,
+    InputItem,
+    InputPurchase,
+    InputUsage,
+    IrrigationRecord,
+    ProfitabilityReport,
+    SoilReport,
+    StorageRecord,
+)
+from app.models.marketplace import (  # noqa: F401
+    BuyerEnquiry,
+    EnquiryMessage,
+    MarketplaceListing,
+    MarketplaceOrder,
+    Offer,
+    OrderStatusEvent,
+    SavedListing,
+)
+from app.models.user import (  # noqa: F401
+    AuditLog,
+    BuyerProfile,
+    BuyerVerificationRequest,
+    FarmerProfile,
+    Notification,
+    RefreshToken,
+    StoredFile,
+    User,
+    UserToken,
+)

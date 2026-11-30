@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply text-forest-900;
+  }
+  :focus-visible {
+    outline: 2px solid theme("colors.forest.400");
+    outline-offset: 2px;
+  }
+}
+
+.prose-ai p + p {
+  margin-top: 0.6rem;
+}
